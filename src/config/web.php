@@ -42,14 +42,29 @@ $config = [
             ],
         ],
         'db' => $db,
-        /*
         'urlManager' => [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
+            'enableStrictParsing' => false,
             'rules' => [
+                'GET books' => 'book/index',
+                'GET book/<id:\d+>' => 'book/view',
+                'POST book' => 'book/create',
+                'PUT book/<id:\d+>' => 'book/update',
+                'DELETE book/<id:\d+>' => 'book/delete',
+
+                'GET authors' => 'author/index',
+                'GET author/<id:\d+>' => 'author/view',
+                'POST author' => 'author/create',
+                'PUT author/<id:\d+>' => 'author/update',
+                'DELETE author/<id:\d+>' => 'author/delete',
+
+                'POST subscribe' => 'subscription/subscribe',
+                'POST unsubscribe' => 'subscription/unsubscribe',
+
+                'GET report/top-authors/<year:\d+>' => 'report/top-authors',
             ],
         ],
-        */
     ],
     'params' => $params,
 ];
