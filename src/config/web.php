@@ -65,6 +65,10 @@ $config = [
                 'GET report/top-authors/<year:\d+>' => 'report/top-authors',
             ],
         ],
+        'smsPilot' => [
+            'class' => \app\components\SMSPilot::class,
+            'apiKey' => 'XXXXXXXXXXXXYYYYYYYYYYYYZZZZZZZZXXXXXXXXXXXXYYYYYYYYYYYYZZZZZZZZ',
+        ],
     ],
     'params' => $params,
 ];

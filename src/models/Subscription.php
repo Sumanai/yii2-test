@@ -20,7 +20,7 @@ class Subscription extends ActiveRecord
         return [
             [['author_id'], 'required'],
             [['user_id'], 'integer'],
-            [['email'], 'email'],
+            [['phone'], 'match', 'pattern' => '/^\+?\d{10,15}$/'],
             [['author_id'], 'exist', 'targetClass' => Author::class, 'targetAttribute' => 'id'],
         ];
     }
